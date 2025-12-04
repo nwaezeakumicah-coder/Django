@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+
+    background-color: rgb(209, 209, 215);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+header{
+    width: 70vw;
+    height: 6vh;
+    background-color: rgb(248, 247, 247);
+    justify-content: center;
+    margin-top: 20px;
+    margin-top: 20px;
+border-radius: 12px;
+padding: 20px 25px 20px 50px;
+}
+
+.grand1{
+    display: flex;
+
+    
+    justify-content: space-between;
+   
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+}
+
+.nav a{
+    text-decoration: none;
+}
+.btn{
+    width: 120px;
+    padding: 6px 10px 6px 10px;
+    
+}
+.btn1{
+    width: 170px;
+    padding: 6px 8px 6px 8px;
+}
+
+.grand2{
+     display: flex;
+     flex-direction: row;
+    align-items: center;    
+    gap: 30px;
+    
+    
+
+    background-color: rgb(248, 247, 247);
+    width: 900px;
+    height: 100px;
+    border-radius: 12px;
+    margin-top: 20px;
+border-radius: 12px;
+padding: 20px 25px 20px 50px;
+    
+}
+
+.img{
+    /* margin-left: 200px */
+}
+
+.txt1 h2,p{
+    /* margin-left: 20px; */
+    /* width: 500px; */
+}
+
+.third{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    background-color: rgb(248, 247, 247);
+    
+    margin-top: 20px;
+    line-height: 20px;
+    
+border-radius: 12px;
+padding: 20px 25px 20px 50px;
+    
+}
+
+.forth{
+      width: 70%;
+    display: flex;
+    align-items: flex-start;
+    border-radius: 12px;
+    background-color: rgb(248, 247, 247);
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    margin-top: 20px;
+border-radius: 12px;
+padding: 20px 25px 20px 50px;
+    
+}
+
+.fivgrand{
+width: 70%;
+border: solid 1px white;
+display: grid;
+grid-template-columns: auto auto auto auto;
+background-color:rgb(248, 247, 247);
+margin-top: 20px;
+border-radius: 12px;
+padding: 20px 25px 20px 50px;
+
+}
+
+.fivgrand p{
+    color: rgb(12, 12, 12);
+}
+    
